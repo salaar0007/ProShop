@@ -1,0 +1,149 @@
+main {
+  min-height: 80vh;
+}
+
+.rating span {
+  margin: 0.1rem;
+}
+
+.rating svg {
+  color: #f8e825;
+  filter: drop-shadow(0 0 4px rgba(248, 232, 37, 0.8));
+}
+
+.rating-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding-left: 0.5rem;
+}
+
+.product-title {
+  height: 2.5em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+table td,
+table th {
+  text-align: center;
+}
+
+.review {
+  margin-top: 30px;
+}
+
+.review h2 {
+  font-size: 24px;
+  background: #1a0030;
+  padding: 10px;
+  border: 1px solid #ff00ff44;
+}
+
+.review button {
+  margin-top: 10px;
+}
+
+.carousel-caption {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* ===== NEON THEME ===== */
+body {
+  background-color: #0a0a0f !important;
+  color: #c0c0e0 !important;
+}
+
+.navbar {
+  background-color: #0d0d1a !important;
+  border-bottom: 1px solid rgba(0, 245, 255, 0.3) !important;
+  box-shadow: 0 0 15px rgba(0, 245, 255, 0.15) !important;
+}
+
+.navbar-brand {
+  color: #00f5ff !important;
+  text-shadow: 0 0 8px #00f5ff, 0 0 20px rgba(0, 245, 255, 0.5) !important;
+  letter-spacing: 2px;
+}
+
+.nav-link {
+  color: #a0a0c0 !important;
+}
+
+.nav-link:hover {
+  color: #00f5ff !important;
+  text-shadow: 0 0 6px #00f5ff;
+}
+
+.card {
+  background-color: #0d0d1a !important;
+  border: 1px solid rgba(0, 245, 255, 0.2) !important;
+  box-shadow: 0 0 10px rgba(0, 245, 255, 0.1) !important;
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.35) !important;
+}
+
+.card-title {
+  color: #c0c0e0 !important;
+}
+
+.card-text.fw-bold,
+h3 {
+  color: #00ff88 !important;
+  text-shadow: 0 0 6px rgba(0, 255, 136, 0.5) !important;
+}
+
+.btn-primary {
+  background: transparent !important;
+  border: 1px solid rgba(255, 0, 255, 0.5) !important;
+  color: #ff00ff !important;
+  text-shadow: 0 0 6px #ff00ff;
+  box-shadow: 0 0 8px rgba(255, 0, 255, 0.2) !important;
+}
+
+.btn-primary:hover {
+  background: rgba(255, 0, 255, 0.1) !important;
+  box-shadow: 0 0 16px rgba(255, 0, 255, 0.5) !important;
+}
+
+/* Alert boxes - Not Delivered / Not Paid */
+.alert-danger {
+  background-color: rgba(255, 0, 0, 0.1) !important;
+  border: 1px solid rgba(255, 0, 0, 0.4) !important;
+  color: #ff4444 !important;
+  text-shadow: 0 0 6px rgba(255, 0, 0, 0.5);
+}
+
+/* h2 headings - Shipping, Payment Method, Order Items */
+h2 {
+  color: #00f5ff !important;
+  text-shadow: 0 0 8px #00f5ff, 0 0 20px rgba(0, 245, 255, 0.4) !important;
+}
+
+footer {
+  background-color: #0d0d1a !important;
+  border-top: 1px solid rgba(255, 0, 255, 0.2) !important;
+  color: #505080 !important;
+}
+/* Alert boxes - Not Delivered / Not Paid */
+.alert-danger {
+  background-color: rgba(255, 0, 0, 0.1) !important;
+  border: 1px solid rgba(255, 0, 0, 0.4) !important;
+  color: #ff4444 !important;
+  text-shadow: 0 0 6px rgba(255, 0, 0, 0.5);
+}
+
+/* White card/list backgrounds */
+.list-group-item {
+  background-color: #0d0d1a !important;
+  border: 1px solid rgba(0, 245, 255, 0.15) !important;
+  color: #c0c0e0 !important;
+}
